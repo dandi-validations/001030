@@ -1,0 +1,46 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:33:28,057 [    INFO] Validating 17 files
+2026-12-13 04:33:35,682 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:33:36,086 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:33:36,106 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:33:36,197 [    INFO] [1/17] sub-c7-1-45V/sub-c7-1-45V_ses-2kHz-stimulation-1-45V_image.nwb: OK
+2026-12-13 04:33:36,231 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:33:36,577 [    INFO] [2/17] sub-c6-1-0V/sub-c6-1-0V_ses-2kHz-stimulation-1-0V_image.nwb: OK
+2026-12-13 04:33:36,587 [    INFO] [3/17] sub-c6-1-45V/sub-c6-1-45V_ses-2kHz-stimulation-1-45V_image.nwb: OK
+2026-12-13 04:33:36,789 [    INFO] [4/17] sub-c5-1-0V/sub-c5-1-0V_ses-2kHz-stimulation-1-0V_image.nwb: OK
+2026-12-13 04:33:36,798 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:33:36,829 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:33:36,985 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:33:37,135 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:33:37,320 [    INFO] [5/17] sub-c5-2-0V/sub-c5-2-0V_ses-2kHz-stimulation-2-0V_image.nwb: OK
+2026-12-13 04:33:37,363 [    INFO] [6/17] sub-c7-2-3V/sub-c7-2-3V_ses-2kHz-stimulation-2-3V_image.nwb: OK
+2026-12-13 04:33:37,436 [    INFO] [7/17] sub-c7-1-0V/sub-c7-1-0V_ses-2kHz-stimulation-1-0V_image.nwb: OK
+2026-12-13 04:33:37,594 [    INFO] [8/17] sub-c8-1-5V/sub-c8-1-5V_ses-2kHz-stimulation-1-5V_image.nwb: OK
+2026-12-13 04:33:37,711 [    INFO] [9/17] sub-c7-1-7V/sub-c7-1-7V_ses-2kHz-stimulation-1-7V_image.nwb: OK
+2026-12-13 04:33:38,250 [    INFO] [10/17] sub-c8-1-75V/sub-c8-1-75V_ses-2kHz-stimulation-1-75V_image.nwb: OK
+2026-12-13 04:33:38,358 [    INFO] [11/17] sub-c7-1-25V/sub-c7-1-25V_ses-2kHz-stimulation-1-25V_image.nwb: OK
+2026-12-13 04:33:38,409 [    INFO] [12/17] sub-c8-1-0V/sub-c8-1-0V_ses-2kHz-stimulation-1-0V_image.nwb: OK
+2026-12-13 04:33:38,857 [    INFO] [13/17] sub-c8-1-25V/sub-c8-1-25V_ses-2kHz-stimulation-1-25V_image.nwb: OK
+2026-12-13 04:33:38,865 [    INFO] [14/17] sub-c5-1-5V/sub-c5-1-5V_ses-2kHz-stimulation-1-5V_image.nwb: OK
+2026-12-13 04:33:38,955 [    INFO] [15/17] sub-c7-2-0V/sub-c7-2-0V_ses-2kHz-stimulation-2-0V_image.nwb: OK
+2026-12-13 04:33:39,046 [    INFO] [16/17] sub-c8-2-0V/sub-c8-2-0V_ses-2kHz-stimulation-2-0V_image.nwb: OK
+2026-12-13 04:33:39,186 [    INFO] [17/17] sub-c6-1-25V/sub-c6-1-25V_ses-2kHz-stimulation-1-25V_image.nwb: OK
+2026-12-13 04:33:40,079 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 17
+By severity:
+  INFO: 17
+By validator:
+  dandi: 17
+By standard:
+  DANDI-LAYOUT: 17
+2026-12-13 04:33:40,079 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.33.26Z-4087.log
+2026-12-13 04:33:40,648 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.33.40Z-9613.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
