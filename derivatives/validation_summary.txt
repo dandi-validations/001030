@@ -1,0 +1,8 @@
+--- Validation Summary ---
+Total issues: 17
+By severity:
+  INFO: 17
+By validator:
+  dandi: 17
+By standard:
+  DANDI-LAYOUT: 17
